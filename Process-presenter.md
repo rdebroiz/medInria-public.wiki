@@ -87,9 +87,10 @@ private:
     medAbstractProcessPresenterPrivate* d;
 };
 ```
-The medAbstractProcessPresenter is parented by a medAbstractProcess. Setting the process used by the presenter can be done only from the constructor of  `medAbstractProcessPresenter`  There is no such things as `void setProcess(medAbstractProcess* process);` So one can't change the process a presenter is dealing with during all it's lifetime.
+The medAbstractProcessPresenter is parented by a medAbstractProcess. Setting the process used by the presenter can be done only from the constructor of  `medAbstractProcessPresenter`.  
+There is no such things as `void setProcess(medAbstractProcess* process);` So one can't change the process a presenter is dealing with during all it's lifetime.
 
-The methods such as `virtual medToolBox* toolbox() const = 0;` construct a new instance of `medToolBox` make the needed connexions between the toolbox and the process, or the toolbox and the presenter (if a intermediate slot is needed) and finally return a pointer on the toolbox.
+The methods to provide GUI components, such as `virtual medToolBox* toolbox() const = 0;` construct a new instance of `medToolBox` make the needed connexions between the toolbox and the process, or the toolbox and the presenter (if a intermediate slot is needed) and finally return a pointer on the toolbox.
 
 There is no members on GUI components in the presenters, it can provide as many instances of GUI compoenents as you need.
 
