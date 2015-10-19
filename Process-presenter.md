@@ -49,7 +49,7 @@ It inherits from QObject and QRunnable so it can easily be run in a worker threa
 
 It emit signals to inform its current state, 
 * success    -> emitted when the process has finished, if all went as expected.
-* failre     -> emitted when the process has finished, if not success.
+* failure     -> emitted when the process has finished, if not success.
 * progressed -> a float, between 0 and 100 representing the % of progression of the process.
 * running    -> emmited each times the process is launch or have finished. 
 
