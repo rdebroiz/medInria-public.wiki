@@ -53,7 +53,7 @@ It emit signals to inform its current state,
 * progressed -> a float, between 0 and 100 representing the % of progression of the process.
 * running    -> emmited each times the process is launch or have finished. 
 
-It give access to a serie of details that provide information about the process. Those details are gathered in the medProcessDetails struct, there are read from the json files coming with abstractions and plugin.
+It give access to a serie of details that provide information about the process. Those details are gathered in the medProcessDetails struct, there are read from the json files coming with abstractions and plugins.
 
 It could be a good things to use subclass of `medAbstractParameter` to set the different parameters needed be concrete, it would allow us to retrieve them from there name even if there are not exposed in the abstractions (and give a way to modify them without GUI access). It can also ease the serialization of process if we want to have it later. If go that we'll want  to have the 3 commented methods to set/get them.
 
