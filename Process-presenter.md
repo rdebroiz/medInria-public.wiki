@@ -55,9 +55,7 @@ It emit signals to inform its current state,
 
 It give access to a serie of details that provide information about the process. Those details are gathered in the medProcessDetails struct, there are read from the json files coming with abstractions and plugins.
 
-It could be a good things to use subclass of `medAbstractParameter` to set the different parameters needed be concrete, it would allow us to retrieve them from there name even if there are not exposed in the abstractions (and give a way to modify them without GUI). It can also ease the serialization of process if we want to have it later. If go that we'll want  to have the 3 commented methods to set/get them.
-
-Note that for now subclass of `medAbstractParameter` directly provide the GUI to modify theme. So for now if we want to have parameters used in process it means that the library where process are defined will have to link against ```Qt5::Widgets```
+It could be a good things to use subclass of `medAbstractParameter` to set the different parameters needed be concrete, it would allow us to retrieve them from there name even if there are not exposed in the abstractions (and give a way to modify them without GUI). It can also ease the serialization of process if we want to have it later. If we go that way we'll want to have the 3 commented methods to set/get them. Note that for now subclass of `medAbstractParameter` directly provide the GUI to modify theme. So for now if we want to have parameters used in process it means that the library where process are defined will have to link against ```Qt5::Widgets```
 
 # medAbstractProcessPresenter
 
