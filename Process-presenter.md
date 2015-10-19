@@ -90,11 +90,12 @@ private:
 The medAbstractProcessPresenter is parented by a medAbstractProcess. Setting the process used by the presenter can be done only from the constructor of  `medAbstractProcessPresenter`.  
 There is no such things as `void setProcess(medAbstractProcess* process);` So one can't change the process a presenter is dealing with during all it's lifetime.
 
-The methods to provide GUI components, such as `virtual medToolBox* toolbox() const = 0;` construct a new instance of `medToolBox` make the needed connexions between the toolbox and the process, or the toolbox and the presenter (if a intermediate slot is needed) and finally return a pointer on the toolbox.
+The methods to provide GUI components, such as `virtual medToolBox* toolbox() const = 0;`, construct a new instance of `QWidget`, make the needed connexions between the widget and the process, or/and the widget and the presenter (if an intermediate slot is needed) and finally return a pointer on the widget.
 
-There is no members on GUI components in the presenters, it can provide as many instances of GUI compoenents as you need.
+There is no members on any GUI components in the presenters, it can provide as many instances of GUI components as you need.
 
-The protected method `QPushButton* runButton() const;` and the prtected slot `void runInThread();` are here for a factorisation purpose. Every process have a run method, every presenter can provide a GUI component to trigger the run of the process. In that case it's a QPushButton which could be reused in `virtual medToolBox* toolbox() const = 0;`
+The protected method `QPushButton* runButton() const;` and the protected slot `void runInThread();` are here for the  purpose of factorisation: 
+Every process have a run method, every presenter have to provide a GUI component to trigger this run. In that case it's a QPushButton which could be reused in `virtual medToolBox* toolbox() const = 0;`. The intermediate slot `void runInThread();` is used to run the process from the `QThreadPool`.
 
 # Plugins and factory
 
