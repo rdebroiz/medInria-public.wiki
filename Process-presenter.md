@@ -97,7 +97,10 @@ There is no members on any GUI components in the presenters, it can provide as m
 The protected method `QPushButton* runButton() const;` and the protected slot `void runInThread();` are here for the  purpose of factorisation: 
 Every process have a run method, every presenter have to provide a GUI component to trigger this run. In that case it's a QPushButton which could be reused in `virtual medToolBox* toolbox() const = 0;`. The intermediate slot `void runInThread();` is used to run the process from the `QThreadPool`.
 
-# Diagram example for medPyramidalEstimateTransoProcess
+### UML diagram example
+
+With a non abstract process `medPyramidalEstimateTransoProcess` which as a `setPatchSize` method non exposed by the abstractions.
+
 [[process_presenter_uml1.png]]
 
 
