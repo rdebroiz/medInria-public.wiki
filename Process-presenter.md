@@ -98,7 +98,7 @@ The protected method `QPushButton* runButton() const;` and the protected slot `v
 Every process have a run method, every presenter have to provide a GUI component to trigger this run. In that case it's a QPushButton which could be reused in `virtual medToolBox* toolbox() const = 0;`. The intermediate slot `void runInThread();` is used to run the process from the `QThreadPool`.
 
 # Diagram example for medPyramidalEstimateTransoProcess
-[[umlBMProcessPresenter.png]]
+[[process_presenter_uml1.png]]
 
 
 # Plugins and factory
